@@ -137,7 +137,7 @@ public sealed class FfmpegFixture : IAsyncLifetime
     private static bool Required =>
         !string.IsNullOrEmpty(Environment.GetEnvironmentVariable("RCC_REQUIRE_FFMPEG"));
 
-    private HashSet<string> _filters = new(StringComparer.Ordinal);
+    private HashSet<string> _filters = [with(StringComparer.Ordinal)];
 
     /// <summary>
     /// Whether this FFmpeg was built with a given filter. Tests for optional features gate on

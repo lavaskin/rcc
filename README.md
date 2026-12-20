@@ -36,7 +36,7 @@ Using material you do not own carries constraints worth understanding before you
 
 | | |
 | --- | --- |
-| .NET | 10 SDK |
+| .NET | 11 SDK |
 | FFmpeg | 6 or later, with `ffmpeg` and `ffprobe` on `PATH` |
 | Encoders | `libx264` required; NVENC used automatically when available |
 
@@ -45,7 +45,7 @@ if unavailable. No configuration is required.
 
 ```bash
 dotnet build
-alias rcc="$PWD/src/ReviewClips.Cli/bin/Debug/net10.0/rcc"
+alias rcc="$PWD/src/ReviewClips.Cli/bin/Debug/net11.0/rcc"
 ```
 
 ---

@@ -26,7 +26,7 @@ jobs:
 
       - uses: actions/setup-dotnet@v4
         with:
-          dotnet-version: '10.0.x'
+          dotnet-version: '11.0.x'
 
       # No packages.lock.json, so setup-dotnet's built-in cache cannot be used.
       # Key on the central package manifest plus every csproj instead.
@@ -74,5 +74,5 @@ jobs:
       # construction — which a unit test over the same types will not.
       - name: Smoke test the CLI
         run: |
-          ./src/ReviewClips.Cli/bin/Release/net10.0/rcc --version
-          ./src/ReviewClips.Cli/bin/Release/net10.0/rcc doctor
+          ./src/ReviewClips.Cli/bin/Release/net11.0/rcc --version
+          ./src/ReviewClips.Cli/bin/Release/net11.0/rcc doctor

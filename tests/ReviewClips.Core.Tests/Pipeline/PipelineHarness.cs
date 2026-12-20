@@ -15,8 +15,8 @@ namespace ReviewClips.Core.Tests.Pipeline;
 /// </summary>
 internal sealed class PipelineHarness
 {
-    private readonly Dictionary<string, MediaInfo> _sources = new(StringComparer.Ordinal);
-    private readonly Dictionary<string, TimeSpan> _audioDurations = new(StringComparer.Ordinal);
+    private readonly Dictionary<string, MediaInfo> _sources = [with(StringComparer.Ordinal)];
+    private readonly Dictionary<string, TimeSpan> _audioDurations = [with(StringComparer.Ordinal)];
     private readonly StubExtractor _extractor = new();
     private readonly StubStitcher _stitcher = new();
 
